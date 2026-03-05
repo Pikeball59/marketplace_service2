@@ -104,6 +104,7 @@ curl -X DELETE "http://localhost:8000/listing/1"
 ### Поиск объявлений
 curl "http://localhost:8000/listing?title=велосипед&price_min=10000&price_max=20000"
 
+```
 ## Структура проекта
 marketplace_service/
 ├── app/
@@ -121,5 +122,5 @@ marketplace_service/
 ├── docker-compose.yml    # запуск приложения и PostgreSQL
 ├── Dockerfile
 └── requirements.txt      # зависимости Python
-
+```
 
