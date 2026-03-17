@@ -10,3 +10,4 @@ async def lifespan(app: FastAPI):
     yield
     print("Shutting down...")
     await engine.dispose()
+
